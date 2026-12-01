@@ -18,7 +18,7 @@
                     <a class="header_link" href="/">Наш бот</a>
                 </li>
                 <li class="set">
-                    <button class="setbut"></button>
+                    <button class="setbut" onclick="window.location.href='/'">></button>
                 </li>
             </ul>
         </div>
@@ -49,8 +49,8 @@
     </script>
 
     <script> // ПОИСК
-        const searchbar=document.getElementById("search")
-        const list=document.getElementById("list")
+        var searchbar=document.getElementById("search")
+        var list=document.getElementById("list")
         var blocks=list.children
         function search(event) {
             if (event.key=="Enter"){

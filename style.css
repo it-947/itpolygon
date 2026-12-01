@@ -189,5 +189,6 @@ body {
         border: none;
         background-color: var(--dark1);
         background-size: contain;
+        cursor: pointer;
     }
 }
