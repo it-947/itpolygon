@@ -129,10 +129,12 @@ body {
     display: block;
     border-radius: 6px 6px 0px 0px;
     object-fit: cover;
+    background-color: var(--dark2);
 }
 
 
 .conttext {
+    border-top: 4px solid var(--dark1);
     display: block;
     padding: 15px;
     background-color: var(--dark2);
